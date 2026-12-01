@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-01",
+  "updated_at": "2026-12-01",
   "stores": [
     {
       "id": "niigata",
@@ -123,7 +123,12 @@
         },
         {
           "store": "nagaoka",
-          "number": "107"
+          "number": "107",
+          "retired_at": "2026-12-01"
+        },
+        {
+          "store": "yuzawa",
+          "number": "020"
         }
       ]
     },
@@ -313,7 +318,8 @@
         },
         {
           "store": "nagaoka",
-          "number": "031"
+          "number": "031",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -343,6 +349,10 @@
       "available_at": [
         {
           "store": "niigata",
+          "number": "031"
+        },
+        {
+          "store": "nagaoka",
           "number": "031"
         },
         {
@@ -398,7 +408,7 @@
         },
         {
           "store": "nagaoka",
-          "number": "077"
+          "number": "105"
         },
         {
           "store": "yuzawa",
@@ -488,7 +498,7 @@
         },
         {
           "store": "nagaoka",
-          "number": "102"
+          "number": "073"
         },
         {
           "store": "nagaoka",
@@ -601,6 +611,14 @@
         {
           "store": "niigata",
           "number": "034"
+        },
+        {
+          "store": "nagaoka",
+          "number": "034"
+        },
+        {
+          "store": "yuzawa",
+          "number": "034"
         }
       ]
     },
@@ -613,7 +631,8 @@
       "available_at": [
         {
           "store": "yuzawa",
-          "number": "034"
+          "number": "034",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -626,7 +645,8 @@
       "available_at": [
         {
           "store": "nagaoka",
-          "number": "034"
+          "number": "034",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -761,6 +781,23 @@
         {
           "store": "nagaoka",
           "number": "111"
+        },
+        {
+          "store": "yuzawa",
+          "number": "124"
+        }
+      ]
+    },
+    {
+      "id": "sake-0221",
+      "brewery": "北雪酒造",
+      "name": "北雪 秋あがり",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/757f220a45d0d2afdcbf8db6cf6e08df.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "nagaoka",
+          "number": "099"
         }
       ]
     },
@@ -811,11 +848,12 @@
         },
         {
           "store": "nagaoka",
-          "number": "108"
+          "number": "094"
         },
         {
           "store": "yuzawa",
-          "number": "096"
+          "number": "096",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -869,6 +907,19 @@
       ]
     },
     {
+      "id": "sake-0218",
+      "brewery": "原酒造",
+      "name": "越の誉 IRIS",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/d347c1dc3cd431319387c4d7e3a5f659.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "nagaoka",
+          "number": "067"
+        }
+      ]
+    },
+    {
       "id": "sake-0042",
       "brewery": "原酒造",
       "name": "越の誉 彩",
@@ -882,7 +933,8 @@
         },
         {
           "store": "nagaoka",
-          "number": "066"
+          "number": "066",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "yuzawa",
@@ -903,6 +955,10 @@
           "number": "066"
         },
         {
+          "store": "nagaoka",
+          "number": "066"
+        },
+        {
           "store": "yuzawa",
           "number": "066"
         }
@@ -915,6 +971,10 @@
       "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2024/09/f4dbdedf9e951547b20ba1debe395acc.jpg",
       "first_seen": "2026-09-01",
       "available_at": [
+        {
+          "store": "nagaoka",
+          "number": "097"
+        },
         {
           "store": "yuzawa",
           "number": "041",
@@ -930,8 +990,29 @@
       "first_seen": "2026-11-01",
       "available_at": [
         {
+          "store": "niigata",
+          "number": "042"
+        },
+        {
           "store": "nagaoka",
           "number": "042"
+        },
+        {
+          "store": "yuzawa",
+          "number": "042"
+        }
+      ]
+    },
+    {
+      "id": "sake-0219",
+      "brewery": "吉乃川",
+      "name": "吉乃川 渓流美",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/6c51cb4c97619373dd6558b4136b2e4b.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "nagaoka",
+          "number": "090"
         }
       ]
     },
@@ -972,7 +1053,8 @@
       "available_at": [
         {
           "store": "nagaoka",
-          "number": "090"
+          "number": "090",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -985,7 +1067,8 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "042"
+          "number": "042",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "nagaoka",
@@ -1029,7 +1112,8 @@
       "available_at": [
         {
           "store": "yuzawa",
-          "number": "124"
+          "number": "124",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -1227,7 +1311,8 @@
         },
         {
           "store": "nagaoka",
-          "number": "070"
+          "number": "070",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -1240,6 +1325,10 @@
       "available_at": [
         {
           "store": "niigata",
+          "number": "070"
+        },
+        {
+          "store": "nagaoka",
           "number": "070"
         },
         {
@@ -1304,6 +1393,32 @@
         {
           "store": "yuzawa",
           "number": "023"
+        }
+      ]
+    },
+    {
+      "id": "sake-0220",
+      "brewery": "峰乃白梅酒造",
+      "name": "峰乃白梅 ひやおろし",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/000000001510_01.webp",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "nagaoka",
+          "number": "098"
+        }
+      ]
+    },
+    {
+      "id": "sake-0210",
+      "brewery": "弥彦酒造",
+      "name": "國酒 伊彌彦",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/de00db10135bba69dc41c15e83e4327d.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "067"
         }
       ]
     },
@@ -1415,7 +1530,8 @@
         },
         {
           "store": "nagaoka",
-          "number": "098"
+          "number": "098",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "yuzawa",
@@ -1438,7 +1554,8 @@
         },
         {
           "store": "nagaoka",
-          "number": "100"
+          "number": "100",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -1452,6 +1569,10 @@
         {
           "store": "niigata",
           "number": "107"
+        },
+        {
+          "store": "nagaoka",
+          "number": "106"
         }
       ]
     },
@@ -1663,7 +1784,8 @@
         },
         {
           "store": "yuzawa",
-          "number": "020"
+          "number": "020",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -1854,7 +1976,8 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "100"
+          "number": "100",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -1891,6 +2014,10 @@
           "number": "079"
         },
         {
+          "store": "nagaoka",
+          "number": "079"
+        },
+        {
           "store": "yuzawa",
           "number": "079"
         }
@@ -1910,7 +2037,8 @@
         },
         {
           "store": "nagaoka",
-          "number": "079"
+          "number": "079",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -1923,6 +2051,10 @@
       "available_at": [
         {
           "store": "niigata",
+          "number": "039"
+        },
+        {
+          "store": "nagaoka",
           "number": "039"
         },
         {
@@ -1945,7 +2077,8 @@
         },
         {
           "store": "nagaoka",
-          "number": "039"
+          "number": "039",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "yuzawa",
@@ -2254,7 +2387,7 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "102"
+          "number": "103"
         },
         {
           "store": "nagaoka",
@@ -2301,7 +2434,8 @@
       "available_at": [
         {
           "store": "yuzawa",
-          "number": "118"
+          "number": "118",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -2349,7 +2483,8 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "101"
+          "number": "101",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -2396,7 +2531,8 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "110"
+          "number": "110",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -2480,7 +2616,7 @@
         },
         {
           "store": "yuzawa",
-          "number": "092"
+          "number": "096"
         }
       ]
     },
@@ -2549,7 +2685,7 @@
       "available_at": [
         {
           "store": "yuzawa",
-          "number": "093"
+          "number": "118"
         }
       ]
     },
@@ -2712,6 +2848,61 @@
       ]
     },
     {
+      "id": "sake-0214",
+      "brewery": "越つかの酒造",
+      "name": "五頭の峰",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/00566a4af43c2cb1adf0ea4765580a90.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "101"
+        },
+        {
+          "store": "nagaoka",
+          "number": "101"
+        },
+        {
+          "store": "yuzawa",
+          "number": "092"
+        }
+      ]
+    },
+    {
+      "id": "sake-0215",
+      "brewery": "越つかの酒造",
+      "name": "五頭の酔泉",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/59e7d0f6c646c430253abcfe6e96f24f.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "102"
+        },
+        {
+          "store": "nagaoka",
+          "number": "102"
+        },
+        {
+          "store": "yuzawa",
+          "number": "093"
+        }
+      ]
+    },
+    {
+      "id": "sake-0217",
+      "brewery": "越つかの酒造",
+      "name": "梅乃泉 純米梅酒",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/441e459439d4f3012f08b1077dd11c7e.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "110"
+        }
+      ]
+    },
+    {
       "id": "sake-0120",
       "brewery": "越つかの酒造",
       "name": "越乃あじわい",
@@ -2720,15 +2911,15 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "028"
+          "number": "100"
         },
         {
           "store": "nagaoka",
-          "number": "028"
+          "number": "100"
         },
         {
           "store": "yuzawa",
-          "number": "028"
+          "number": "091"
         }
       ]
     },
@@ -2796,15 +2987,18 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "093"
+          "number": "093",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "nagaoka",
-          "number": "094"
+          "number": "094",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "yuzawa",
-          "number": "091"
+          "number": "091",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -2817,11 +3011,13 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "103"
+          "number": "103",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "nagaoka",
-          "number": "106"
+          "number": "106",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -2834,11 +3030,13 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "024"
+          "number": "024",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "nagaoka",
-          "number": "024"
+          "number": "024",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "yuzawa",
@@ -3005,6 +3203,10 @@
           "number": "009"
         },
         {
+          "store": "nagaoka",
+          "number": "009"
+        },
+        {
           "store": "yuzawa",
           "number": "009"
         }
@@ -3024,7 +3226,8 @@
         },
         {
           "store": "nagaoka",
-          "number": "009"
+          "number": "009",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "yuzawa",
@@ -3133,11 +3336,26 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "067"
+          "number": "067",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "nagaoka",
-          "number": "067"
+          "number": "067",
+          "retired_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "sake-0211",
+      "brewery": "雪椿酒造",
+      "name": "ゆきつばき ひやおろし",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/94077dc39172f2a262e7a7aeba6e8006.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "090"
         }
       ]
     },
@@ -3152,6 +3370,19 @@
           "store": "yuzawa",
           "number": "105",
           "retired_at": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "id": "sake-0216",
+      "brewery": "雪椿酒造",
+      "name": "月の玉響",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/0c389c77dcfba55fca55460986700b95.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "104"
         }
       ]
     },
@@ -3226,7 +3457,7 @@
       "available_at": [
         {
           "store": "niigata",
-          "number": "104"
+          "number": "059"
         },
         {
           "store": "niigata",
@@ -3234,7 +3465,7 @@
         },
         {
           "store": "nagaoka",
-          "number": "097"
+          "number": "108"
         },
         {
           "store": "nagaoka",
@@ -3358,7 +3589,8 @@
       "available_at": [
         {
           "store": "nagaoka",
-          "number": "105"
+          "number": "105",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -3394,6 +3626,23 @@
           "store": "niigata",
           "number": "090",
           "retired_at": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "id": "sake-0213",
+      "brewery": "高の井酒造",
+      "name": "田友 生酛仕込生原酒",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/61d9924821a46a062935a057654c511d.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "099"
+        },
+        {
+          "store": "nagaoka",
+          "number": "107"
         }
       ]
     },
@@ -3473,6 +3722,23 @@
       ]
     },
     {
+      "id": "sake-0208",
+      "brewery": "高野酒造",
+      "name": "水の都 柳都",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/fdeaee037cf2dd63703681dcf7831283.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "024"
+        },
+        {
+          "store": "nagaoka",
+          "number": "024"
+        }
+      ]
+    },
+    {
       "id": "sake-0179",
       "brewery": "高野酒造",
       "name": "越路吹雪 大吟醸50",
@@ -3481,6 +3747,10 @@
       "available_at": [
         {
           "store": "niigata",
+          "number": "019"
+        },
+        {
+          "store": "nagaoka",
           "number": "019"
         },
         {
@@ -3503,7 +3773,8 @@
         },
         {
           "store": "nagaoka",
-          "number": "019"
+          "number": "019",
+          "retired_at": "2026-12-01"
         },
         {
           "store": "yuzawa",
@@ -3568,6 +3839,19 @@
       ]
     },
     {
+      "id": "sake-0212",
+      "brewery": "麒麟山酒造",
+      "name": "麒麟山 ながれぼし",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2026/11/1291ce1659a0243afc026b090457b762.jpg",
+      "first_seen": "2026-12-01",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "093"
+        }
+      ]
+    },
+    {
       "id": "sake-0156",
       "brewery": "麒麟山酒造",
       "name": "麒麟山 伝統辛口",
@@ -3576,7 +3860,8 @@
       "available_at": [
         {
           "store": "nagaoka",
-          "number": "099"
+          "number": "099",
+          "retired_at": "2026-12-01"
         }
       ]
     },
@@ -3595,24 +3880,11 @@
       ]
     },
     {
-      "id": "sake-0202",
+      "id": "sake-0209",
       "brewery": "麒麟山酒造",
-      "name": "麒麟山 超辛口 生酒",
-      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2022/09/a105b90e3deaf8b498452239e21d3570.jpg",
-      "first_seen": "2026-10-01",
-      "available_at": [
-        {
-          "store": "yuzawa",
-          "number": "042"
-        }
-      ]
-    },
-    {
-      "id": "sake-0158",
-      "brewery": "麒麟山酒造",
-      "name": "麒麟山やわらか",
+      "name": "麒麟山 純米辛口",
       "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2019/10/0fafdcf827b888678a67287ddd4f35d2.jpg",
-      "first_seen": "2026-04-18",
+      "first_seen": "2026-12-01",
       "available_at": [
         {
           "store": "niigata",
@@ -3625,6 +3897,44 @@
         {
           "store": "yuzawa",
           "number": "030"
+        }
+      ]
+    },
+    {
+      "id": "sake-0202",
+      "brewery": "麒麟山酒造",
+      "name": "麒麟山 超辛口 生酒",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2022/09/a105b90e3deaf8b498452239e21d3570.jpg",
+      "first_seen": "2026-10-01",
+      "available_at": [
+        {
+          "store": "yuzawa",
+          "number": "042",
+          "retired_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "sake-0158",
+      "brewery": "麒麟山酒造",
+      "name": "麒麟山やわらか",
+      "image_url": "https://www.ponshukan.com/wp/wp-content/uploads/2019/10/0fafdcf827b888678a67287ddd4f35d2.jpg",
+      "first_seen": "2026-04-18",
+      "available_at": [
+        {
+          "store": "niigata",
+          "number": "030",
+          "retired_at": "2026-12-01"
+        },
+        {
+          "store": "nagaoka",
+          "number": "030",
+          "retired_at": "2026-12-01"
+        },
+        {
+          "store": "yuzawa",
+          "number": "030",
+          "retired_at": "2026-12-01"
         }
       ]
     }
